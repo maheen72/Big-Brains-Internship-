@@ -8,3 +8,7 @@ venv/
 **/.chroma_db/
 **/main-backup.py
 **/main_backup.py
+
+# Local vector databases
+chroma_db/
+**/chroma_db/
