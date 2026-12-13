@@ -17,7 +17,7 @@ from pypdf import PdfReader
 load_dotenv()
 
 API_KEY = os.getenv("GENAI_API_KEY")
-MODEL_NAME = os.getenv("GEMINI_MODEL", "gemini-3.5-flash")
+MODEL_NAME = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
 
 st.set_page_config(
     page_title="AI StudyMate",
