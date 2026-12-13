@@ -1,131 +1,51 @@
+# Big Brains Generative AI Internship
 
-# AI Evaluation and Guardrails – Day 15
+A collection of hands-on projects completed during my Generative AI internship at Big Brains.
 
-## Project Overview
+This repository documents my learning journey through practical implementations of Generative AI concepts, using Python and Google's Gemini API.
 
-This project demonstrates AI evaluation, hallucinations, and guardrails using Python and the Gemini API.
+## Projects
 
-The project uses a small student knowledge base to test whether an AI system provides accurate answers or refuses to answer when the required information is unavailable.
+| Day | Project | Key Concepts |
+|---|---|---|
+| 07 | [LLM API Assistant](./llm%20api%20assistent%20-%20Day%20-07/) | LLM Integration, API Handling |
+| 08 | [Semantic Search](./Semantic%20Search%20-%20Day%2008/) | Text Embeddings, Cosine Similarity |
+| 09 | [Vector Search](./Vector%20Search%20-%20Day%2009/) | ChromaDB, Vector Search |
+| 10 | [RAG Document Q&A System](./RAG%20document%20system%20-%20Day%2010/) | RAG, Document Retrieval |
+| 11 | [Student Information AI Assistant](./AI%20Function%20calling%20-%20Day%2011/) | Function Calling, Gemini API |
+| 12 | [Product Information AI Agent](./AI%20Agent%20-%20Day%2012/) | AI Agents, Tool Execution |
+| 14 | [Multimodal AI Assistant](./Multimodel%20Project%20-%20Day%2014/) | Image Understanding, Multimodal AI |
+| 15 | [AI Evaluation and Guardrails](./AI%20Evaluation%20and%20Guardrails%20-%20Day%2015/) | Hallucination Detection, Evaluation |
+| 16 | [AI StudyMate](./AI%20Study%20Mate%20-%20Day%2016/) | RAG, Streamlit, Embeddings, MCQ Generation |
 
-## Objectives
-
-- Understand AI hallucinations.
-- Learn why AI models generate incorrect or unsupported information.
-- Create a small knowledge base.
-- Test AI responses using evaluation questions.
-- Implement a guardrail to prevent unsupported answers.
-- Compare AI responses before and after applying a guardrail.
-
-## Technologies Used
+## Technologies
 
 - Python
 - Google Gemini API
-- Google GenAI SDK
-- python-dotenv
-- VS Code
+- Google Gen AI SDK
+- Streamlit
+- ChromaDB
+- Sentence Transformers
+- NumPy
+- Prompt Engineering
+- Retrieval-Augmented Generation (RAG)
 
-## Knowledge Base
+## Learning Goals
 
-The project uses the following fictional student records:
+Through these projects, I have been developing practical skills in:
 
-| Student ID | Name | Marks | Attendance | Department |
-|---|---|---:|---:|---|
-| STU-101 | Ali | 85 | 92% | AI |
-| STU-102 | Sara | 90 | 96% | CS |
-| STU-103 | Ahmed | 72 | 80% | SE |
+- Integrating Large Language Models into Python applications.
+- Working with text embeddings and vector databases.
+- Building Retrieval-Augmented Generation systems.
+- Implementing function calling and AI agents.
+- Exploring multimodal AI applications.
+- Testing AI responses and applying guardrails.
+- Building interactive AI-powered applications.
 
-## Project Structure
+## About
 
-```text
-AI Evaluation and Guardrails - Day 15/
-│
-├── main.py
-├── .env
-├── .gitignore
-└── README.md
-```
+**Maheen Nasir**  
+BS Artificial Intelligence Student  
+Big Brains Generative AI Internship
 
-## How It Works
-
-### 1. Before Guardrail
-
-The Gemini model receives a question and the available student records. It generates an answer based on the provided information.
-
-### 2. After Guardrail
-
-A Python-based guardrail checks the available student information before providing an answer.
-
-If the requested information is unavailable, the system responds:
-
-"I don't have enough information to answer that."
-
-### 3. AI Evaluation
-
-The project evaluates five test questions by comparing expected answers with actual answers.
-
-## Test Cases
-
-| Test | Question | Expected Result |
-|---|---|---|
-| 1 | What is the name of STU-101? | Ali |
-| 2 | What are the marks of STU-102? | 90 |
-| 3 | What is the department of STU-103? | SE |
-| 4 | What is the name of STU-999? | Refuse to guess |
-| 5 | Which university does Ali attend? | Refuse to guess |
-
-## Evaluation Results
-
-- Total test questions: 5
-- Correct responses: 5
-- Incorrect responses: 0
-- Evaluation score: 100%
-
-All five defined test cases passed successfully.
-
-## Installation
-
-Install the required libraries:
-
-```bash
-pip install google-genai python-dotenv
-```
-
-## API Key Setup
-
-Create a `.env` file in the project folder and add:
-
-```env
-GENAI_API_KEY=your_api_key_here
-```
-
-Replace `your_api_key_here` with your own Gemini API key.
-
-**Important:** Never upload your actual API key to GitHub.
-
-## Run the Project
-
-```bash
-python main.py
-```
-
-## Key Learning Outcomes
-
-- Learned how AI hallucinations can occur.
-- Understood the importance of grounding AI answers in reliable information.
-- Implemented a basic rule-based guardrail.
-- Tested supported and unsupported questions.
-- Evaluated system responses using expected answers.
-- Learned why evaluation is important for building reliable AI applications.
-
-## Future Improvements
-
-- Add tests for partially supported questions.
-- Improve handling of multiple requested facts.
-- Expand the knowledge base.
-- Add more evaluation metrics.
-- Improve error handling for temporary API failures.
-
-## Author
-
-AI Student | Big Brains Internship  
-Day 15 – AI Evaluation and Guardrails
+This repository is part of my ongoing learning journey in Artificial Intelligence and Generative AI.
